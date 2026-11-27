@@ -1,10 +1,13 @@
 # CloudStream Starter
 
-A minimal starter repository for organizing a CloudStream extension project.
+Generic CloudStream extension scaffold with Gradle project files and a demo placeholder provider.
 
-> This starter is a workspace/template only. It does not contain site-specific scraping, media extraction, or streaming functionality.
+> The demo provider intentionally does not scrape or extract content. Replace it with a lawful source you are authorized to access.
 
-## Next steps
-- Add extension source code and build configuration following current CloudStream plugin developer documentation.
-- Keep configuration and code transparent and compliant with applicable laws and site terms.
-- Use GitHub Actions to run builds once the Gradle project is added.
+## Structure
+- `DemoProvider/`: sample plugin module
+- `build.gradle.kts`: shared Android/Kotlin/CloudStream build configuration
+- `settings.gradle.kts`: module registration
+
+## Build
+This project uses the CloudStream Gradle plugin. Dependency and SDK versions may require updates to match current tooling. CI build workflow and installable package verification remain pending.
