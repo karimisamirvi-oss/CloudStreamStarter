@@ -1,0 +1,17 @@
+name: Starter check
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Verify starter files
+        run: |
+          test -f README.md
+          echo "Starter repository is ready. Add a Gradle project to enable compilation."
