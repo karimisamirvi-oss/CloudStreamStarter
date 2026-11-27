@@ -1,0 +1,8 @@
+{
+  "name": "CloudStreamStarter Repository",
+  "description": "Starter repository for CloudStream extensions",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/karimisamirvi-oss/CloudStreamStarter/main/plugins.json"
+  ]
+}
